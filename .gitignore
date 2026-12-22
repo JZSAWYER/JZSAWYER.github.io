@@ -1,2 +1,12 @@
 push.sh
 .DS_Store
+
+# Keep personal records and generated copies private
+.intern_workspace/
+.bundle/config
+_site/
+*Academic*Transcript*.pdf
+*Personal*CV*.pdf
+*[Cc][Vv]*.[Pp][Dd][Ff]
+*[Rr][Ee][Ss][Uu][Mm][Ee]*.[Pp][Dd][Ff]
+*简历*.[Pp][Dd][Ff]
